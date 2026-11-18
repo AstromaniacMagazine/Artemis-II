@@ -7,7 +7,8 @@ permissions:
   contents: read
 jobs:
   links:
-    runs-on: ubuntu-latest
+    # Windows TLS can build the NASA intermediate certificate chain.
+    runs-on: windows-2025
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
