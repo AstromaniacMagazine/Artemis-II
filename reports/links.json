@@ -1,6 +1,6 @@
 {
   "summary": {
-    "checkedAt": "2026-11-02T18:36:33.780Z",
+    "checkedAt": "2026-11-18T10:49:48.284Z",
     "total": 51,
     "passed": 51,
     "failed": 0,
@@ -26,7 +26,7 @@
     {
       "url": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4",
       "kind": "video",
-      "status": 206,
+      "status": 200,
       "type": "video/mp4",
       "finalURL": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4",
       "result": "pass"
@@ -91,16 +91,16 @@
       "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/European_Service_Module_engines_powering_Artemis_II",
       "kind": "page",
       "status": 206,
-      "type": "text/html; charset=utf-8",
-      "finalURL": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/European_Service_Module_engines_powering_Artemis_II",
+      "type": "text/html; charset=UTF-8",
+      "finalURL": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/european-service-module-engines-powering-artemis-ii",
       "result": "pass"
     },
     {
       "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Orion/European_Service_Module",
       "kind": "page",
       "status": 206,
-      "type": "text/html; charset=utf-8",
-      "finalURL": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Orion/European_Service_Module",
+      "type": "text/html; charset=UTF-8",
+      "finalURL": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/european-service-module",
       "result": "pass"
     },
     {

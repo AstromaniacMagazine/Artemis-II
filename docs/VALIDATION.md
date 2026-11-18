@@ -18,3 +18,8 @@ Verified on 28 September 2026. Tested application commit: `f61f233`. Production 
 - Live Squarespace: **not yet connected or verified**. The available browser session is at the Squarespace login screen. Its platform scripts, advertisements and global styles are outside the isolated build and may affect performance. Re-test on the actual magazine URL after installation.
 
 No claim is made of guaranteed traffic growth, search ranking improvement, or measured live load-time reduction before the updated page is installed and measured.
+
+## Link checker follow-up — 18 November 2026
+
+The 16 November scheduled run passed 50 URLs, reported zero confirmed broken links and one unverified NASA SVS video. Node reproduced an incomplete certificate-chain error. Windows curl verified the same HTTPS video successfully without disabling certificate validation. The checker now uses this platform TLS fallback only for missing-issuer/intermediate-chain errors, preserves strict failures, and records underlying error codes. A fresh local strict run passed 51/51 links on 18 November. GitHub verification: https://github.com/AstromaniacMagazine/Artemis-II/actions/runs/44288920882 .
+The GitHub verification also succeeded: 51 passed, zero failed, zero unverified.

@@ -1,20 +1,21 @@
-# Release status — 28 September 2026
+# Release status — 18 November 2026
 
-Implementation and GitHub publishing are complete. Do not rebuild the project from scratch on resumption.
+The GitHub implementation is complete; the one-time Squarespace installation is NOT published. Do not rebuild from scratch.
 
-- Published preview: https://astromaniacmagazine.github.io/Artemis-II/
-- Tested application commit: `f61f233`; production version: `afdf5127a9067f9c`.
-- Successful deployment and 33 browser tests: https://github.com/AstromaniacMagazine/Artemis-II/actions/runs/36408517672
-- Content tests: 7 passed. External URLs: 51 passed. Details: `docs/VALIDATION.md`.
-- All 14 editorial sections are independently editable under `src/sections/`.
-- Pushes to main automatically test and deploy. Weekly external-link checks are configured.
+- Source: `src/sections/` (14 independently editable sections).
+- Production version: `959ce80e0cbb2e98`; editorial review date: 2 November 2026.
+- Deployment and 33 browser tests passed on 2 November: https://github.com/AstromaniacMagazine/Artemis-II/actions/runs/41503224871
+- Public magazine HTML checked 18 November: HTTP 200, legacy hero present, new `am-artemis` report absent.
+- November 2 editor changes were not saved. The former in-app editor tab is no longer available on 18 November. Inspect the page afresh before modifying it.
+- Recovery copy created earlier: Artemis II — Recovery 28 Sep 2026; disabled, Not Linked, slug `artemis-ii-mission-report-1`. Confirm it remains available before installation.
 
-## Only remaining work
+## Remaining website work
 
-The existing Squarespace magazine page still needs its one-time connection. The user has been asked to sign into Squarespace in the Codex browser. No authenticated session was available; no live magazine changes have been made.
+Follow `docs/DEPLOYMENT.md`: install the full production `dist/squarespace.html` into one block, remove the old blocks and their sections, verify automatic section height and mobile layout, update page SEO metadata, save, then verify the public URL and release version. Check current primary sources for changes since the editorial review. Keep the global footer intact.
 
-After sign-in, follow `docs/DEPLOYMENT.md`: duplicate the existing page for recovery, replace the old report blocks with the complete production `dist/squarespace.html`, set the documented SEO metadata, verify section height and global styling on phone and desktop, save, then check the public magazine URL and matching release version.
+Future browser-visible updates become automatic after this installation. The raw Squarespace HTML snapshot and social preview metadata still need a manual refresh after substantial editorial changes.
 
-The production installation file is also published at https://astromaniacmagazine.github.io/Artemis-II/squarespace.html . It contains the full readable HTML/CSS and fallback controls, plus the automatic GitHub release loader.
+## November 16 link alert
 
-Future browser-visible updates are automatic after installation. The raw Squarespace HTML snapshot and social-preview metadata require refresh after significant editorial changes; see the deployment document's SEO explanation. Do not claim full live-site completion until the actual magazine URL is verified.
+The weekly check passed 50 URLs and could not verify one NASA SVS mission-map video; no HTTP broken links were reported. Reproduced Node `UNABLE_TO_VERIFY_LEAF_SIGNATURE` on November 18; Windows curl independently returned HTTP 200 and video/mp4 with TLS verification enabled. Commit `827378e` adds a platform-TLS fallback for intermediate-chain errors, retains strict failure reporting, adds network retry delays, and runs the weekly checker on Windows 2025. Verification run: https://github.com/AstromaniacMagazine/Artemis-II/actions/runs/44288920882 . Verified successful on 18 November: 51 passed, zero failed, zero unverified.
+
