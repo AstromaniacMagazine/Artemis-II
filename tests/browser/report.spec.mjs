@@ -100,3 +100,58 @@ test('a new release replaces the snapshot and initialises exactly once',async({p
  await page.getByRole('tab',{name:'Artemis III',exact:true}).click();
  await expect(page.locator('#timeline-panel-2')).toBeVisible();
 });
+
+test('the five launch captions keep their outline and can be paged on a phone',async({page})=>{
+ await page.setViewportSize({width:360,height:720});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.goto('/');
+ const gallery=page.locator('[data-slides]');
+ const captions=gallery.locator('figcaption h3');
+ await expect(captions).toHaveCount(5);
+ for(const caption of await captions.all()){
+   expect(await caption.evaluate(el=>getComputedStyle(el).textShadow.includes('0, 0, 0'))).toBeTruthy();
+ }
+ const next=page.getByRole('button',{name:'Next photograph'});
+ const previous=page.getByRole('button',{name:'Previous photograph'});
+ await expect(previous).toBeDisabled();
+ for(let i=1;i<5;i++){
+   await next.click();
+   await expect(page.locator('.am-slide-controls span')).toHaveText((i+1)+' / 5');
+   await expect(captions.nth(i)).toBeInViewport();
+ }
+ await expect(next).toBeDisabled();
+ await previous.click();
+ await expect(page.locator('.am-slide-controls span')).toHaveText('4 / 5');
+ await page.screenshot({path:'test-results/'+test.info().project.name+'-gallery.png'});
+});
+test('the next mission and all film controls are available without loading the films',async({page})=>{
+ await page.goto('/');
+ await expect(page.locator('#timeline-panel-2')).toBeVisible();
+ await expect(page.locator('#timeline-panel-2')).toContainText('Blue Moon');
+ await expect(page.locator('#timeline-panel-2')).toContainText('Starship');
+ await expect(page.locator('video')).toHaveCount(7);
+ await expect(page.locator('video[src],audio[src]')).toHaveCount(0);
+ await expect(page.locator('[data-audio]')).toHaveCount(23);
+});
+test('opening text is readable while every image and font is unavailable',async({page})=>{
+ await page.setViewportSize({width:320,height:640});
+ await page.route(/\.(webp|woff2)$/,route=>route.abort());
+ await page.goto('/');
+ await expect(page.locator('#am-title')).toBeInViewport();
+ await expect(page.locator('.am-deck')).toBeVisible();
+ await expect(page.locator('.am-hero a[href="#am2-essentials"]')).toBeInViewport();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+});
+test('a locally generated audio clip plays and stops when closed',async({page})=>{
+ const pcm=Buffer.alloc(44+16000*3);
+ pcm.write('RIFF');pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVEfmt ',8);
+ pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);
+ pcm.writeUInt32LE(8000,24);pcm.writeUInt32LE(16000,28);pcm.writeUInt16LE(2,32);
+ pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(pcm.length-44,40);
+ await page.route(/\.wav$/,route=>route.fulfill({contentType:'audio/wav',body:pcm}));
+ await page.goto('/');
+ await page.locator('[data-audio][href$=".wav"]:visible').first().click();
+ await expect.poll(()=>page.locator('audio').evaluate(a=>a.currentTime)).toBeGreaterThan(0);
+ await page.locator('[data-player-close]').click();
+ await expect(page.locator('audio')).not.toHaveAttribute('src',/.+/);
+});

@@ -1,16 +1,16 @@
 {
   "title": "Artemis II Mission Report | Astromaniac Magazine",
-  "description": "Artemis II, from launch to lunar flyby and splashdown. Explore the crew, Orion, mission photographs, audio and what comes next with Astromaniac Magazine.",
+  "description": "Follow the Artemis II crew from launch to lunar flyby and splashdown through NASA photographs, mission audio and flight data. See what Artemis III will test.",
   "canonical": "https://www.astromaniacmagazine.com/artemis-ii-mission-report",
   "assetBase": "https://astromaniacmagazine.github.io/Artemis-II/",
-  "reviewedDate": "2026-11-02",
-  "reviewedLabel": "2 November 2026",
+  "reviewedDate": "2026-12-26",
+  "reviewedLabel": "26 December 2026",
   "facts": {
     "totalMiles": "695,081",
     "farthestMiles": "252,756",
     "closestMiles": "4,067",
     "duration": "9d 1h 32m",
-    "accords": "78"
+    "accords": "79"
   },
   "sections": [
     "hero",
@@ -42,7 +42,8 @@
     "iii": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
     "architecture": "https://www.nasa.gov/directorates/esdmd/nasa-strengthens-artemis-adds-mission-refines-overall-architecture/",
     "v": "https://www.nasa.gov/event/artemis-v/",
-    "hardware": "https://www.nasa.gov/blogs/missions/2026/10/13/nasa-completes-artemis-iii-booster-stacking-shares-status-update/",
-    "science": "https://www.nasa.gov/blogs/missions/2026/10/07/nasa-releases-artemis-ii-lunar-science-data-images/"
+    "hardware": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+    "science": "https://www.nasa.gov/blogs/missions/2026/10/07/nasa-releases-artemis-ii-lunar-science-data-images/",
+    "shield": "https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/"
   }
 }

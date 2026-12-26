@@ -1,8 +1,8 @@
 {
   "summary": {
-    "checkedAt": "2026-11-18T10:49:48.284Z",
-    "total": 51,
-    "passed": 51,
+    "checkedAt": "2026-12-26T20:04:26.211Z",
+    "total": 62,
+    "passed": 62,
     "failed": 0,
     "unverified": 0
   },
@@ -24,11 +24,83 @@
       "result": "pass"
     },
     {
+      "url": "https://images-assets.nasa.gov/video/art002m1200912222_Liftoff_1/art002m1200912222_Liftoff_1~medium.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/art002m1200912222_Liftoff_1/art002m1200912222_Liftoff_1~medium.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/art002m1200912222_Liftoff_1/art002m1200912222_Liftoff_1~mobile.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/art002m1200912222_Liftoff_1/art002m1200912222_Liftoff_1~mobile.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/art002m1200912239A_Core-Seperation_SAW1/art002m1200912239A_Core-Seperation_SAW1~medium.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/art002m1200912239A_Core-Seperation_SAW1/art002m1200912239A_Core-Seperation_SAW1~medium.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/art002m1200912239A_Core-Seperation_SAW1/art002m1200912239A_Core-Seperation_SAW1~mobile.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/art002m1200912239A_Core-Seperation_SAW1/art002m1200912239A_Core-Seperation_SAW1~mobile.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/MAF_20260420_CS3_Rollout_v2/MAF_20260420_CS3_Rollout_v2~medium.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/MAF_20260420_CS3_Rollout_v2/MAF_20260420_CS3_Rollout_v2~medium.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/MAF_20260420_CS3_Rollout_v2/MAF_20260420_CS3_Rollout_v2~mobile.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/MAF_20260420_CS3_Rollout_v2/MAF_20260420_CS3_Rollout_v2~mobile.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/NASA%E2%80%99s%20Artemis%20III%20Announcement%20%28Official%20NASA%20Trailer%29/NASA%E2%80%99s%20Artemis%20III%20Announcement%20%28Official%20NASA%20Trailer%29~orig.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/NASA%E2%80%99s%20Artemis%20III%20Announcement%20%28Official%20NASA%20Trailer%29/NASA%E2%80%99s%20Artemis%20III%20Announcement%20%28Official%20NASA%20Trailer%29~orig.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II~medium.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II~medium.mp4",
+      "result": "pass"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/video/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II~mobile.mp4",
+      "kind": "video",
+      "status": 206,
+      "type": "video/mp4",
+      "finalURL": "https://images-assets.nasa.gov/video/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II/Share%20Your%20NASAMoonCrew%20and%20Get%20Excited%20for%20Artemis%20II~mobile.mp4",
+      "result": "pass"
+    },
+    {
       "url": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4",
       "kind": "video",
-      "status": 200,
+      "status": 206,
       "type": "video/mp4",
-      "finalURL": "https://svs.gsfc.nasa.gov/vis/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4",
+      "finalURL": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020400/a020412/jsc2025m000169_Artemis_II_Mission_Map_720.mp4",
       "result": "pass"
     },
     {
@@ -92,7 +164,7 @@
       "kind": "page",
       "status": 206,
       "type": "text/html; charset=UTF-8",
-      "finalURL": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/european-service-module-engines-powering-artemis-ii",
+      "finalURL": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/european-service-module-engines-powering-artemis-ii",
       "result": "pass"
     },
     {
@@ -136,11 +208,11 @@
       "result": "pass"
     },
     {
-      "url": "https://www.nasa.gov/blogs/missions/2026/10/13/nasa-completes-artemis-iii-booster-stacking-shares-status-update/",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
       "kind": "page",
       "status": 200,
       "type": "text/html; charset=UTF-8",
-      "finalURL": "https://www.nasa.gov/blogs/missions/2026/10/13/nasa-completes-artemis-iii-booster-stacking-shares-status-update/",
+      "finalURL": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
       "result": "pass"
     },
     {
@@ -165,6 +237,14 @@
       "status": 200,
       "type": "text/html; charset=UTF-8",
       "finalURL": "https://www.nasa.gov/mission/artemis-ii/",
+      "result": "pass"
+    },
+    {
+      "url": "https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/",
+      "kind": "page",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "finalURL": "https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/",
       "result": "pass"
     },
     {
@@ -405,6 +485,14 @@
       "status": 206,
       "type": "audio/mpeg",
       "finalURL": "https://www.nasa.gov/wp-content/uploads/2026/01/victor-glover-clip-exploring-is-who-we-are.mp3",
+      "result": "pass"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/01/what-we-say-future-of-moon-science.wav",
+      "kind": "audio",
+      "status": 206,
+      "type": "audio/wav",
+      "finalURL": "https://www.nasa.gov/wp-content/uploads/2026/01/what-we-say-future-of-moon-science.wav",
       "result": "pass"
     },
     {
