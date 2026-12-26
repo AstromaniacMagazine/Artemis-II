@@ -23,3 +23,9 @@ No claim is made of guaranteed traffic growth, search ranking improvement, or me
 
 The 16 November scheduled run passed 50 URLs, reported zero confirmed broken links and one unverified NASA SVS video. Node reproduced an incomplete certificate-chain error. Windows curl verified the same HTTPS video successfully without disabling certificate validation. The checker now uses this platform TLS fallback only for missing-issuer/intermediate-chain errors, preserves strict failures, and records underlying error codes. A fresh local strict run passed 51/51 links on 18 November. GitHub verification: https://github.com/AstromaniacMagazine/Artemis-II/actions/runs/44288920882 .
 The GitHub verification also succeeded: 51 passed, zero failed, zero unverified.
+
+## GitHub edition · 26 December 2026
+
+[Run 52001467103](https://github.com/AstromaniacMagazine/Artemis-II/actions/runs/52001467103) passed 45 Playwright tests across desktop Chromium, phone Chromium and phone WebKit. Additional coverage includes all five outlined captions, mobile gallery navigation, the default Artemis III panel, a 320px opening without fonts or photographs and playback of a generated WAV fixture. Seven content checks passed. The strict external check passed 62/62 resources, including the on-demand films and audio. It checks HTTP responses and media types, not end-to-end playback of each remote file.
+
+The production report contains 14,125 bytes of gzipped HTML, 4,034 bytes of gzipped CSS and 2,306 bytes of gzipped application JavaScript. Opening image candidates range from 10,458 to 32,120 bytes. These figures exclude Squarespace, media, fonts and the update loader. They do not establish live Core Web Vitals or search rankings. The public magazine URL still had the legacy opening during this check.

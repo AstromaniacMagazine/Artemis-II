@@ -36,3 +36,10 @@ Editorial style: British spelling and day–month dates; less vague spectacle la
 - All 51 linked external resources passed a fresh check on 2 November. The checker now spaces requests and respects rate-limit retry delays to reduce false failures from NASA throttling.
 
 Current primary-source URLs are recorded in `src/site.json` and the report's sources section.
+
+## 26 December 2026
+
+- [NASA’s Artemis III plan](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/) describes an intended 14-day 2027 flight in low Earth orbit, with entry into Blue Moon and a separate docking without entry into Starship. The timeline opens on this mission.
+- [Kennedy and Marshall progress, 23 December](https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/) covers preparations for the tanking rehearsal and installation of the remaining five parachutes. The rehearsal is described as planned.
+- [NASA’s 15 October engineering analysis](https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/) found nine areas of heat-shield char loss compared with 103 on Artemis I.
+- [NASA’s Accords register](https://www.nasa.gov/artemis-accords/) lists Kazakhstan as the 79th signatory on 13 December.
